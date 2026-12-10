@@ -71,26 +71,33 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 • add slow.lib with a label Slow or any identifier of your own.
 
 ### Fig.1 Add slow Library set
-
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/612ac2ff-ec98-45cf-9062-43f35fc8462f" />
 • add fast.lib with a label Fast or any identifier of your own.
 
 ### Fig.2 Add fast Library set
 
-• Adding RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/133fa4f3-5155-4d81-87db-7a3bc7e593a2" />
+ RC Corners can also be done in a similar process. The temperature value can be found under the corresponding liberty file. Also, cap table and RC Tech files can be added from Foundry where available.
 
 ### Fig.3 Add RC corner
+<img width="1920" height="1200" alt="Screenshot 2026-11-21 155250" src="https://github.com/user-attachments/assets/79c9c4d1-e71c-4eab-80ed-e3fce36a9c41" />
 
 • Delay Corners are formed by combining Library Sets with RC Corners.
 
 ### Fig.4 Add Delay corner Max_delay & Min_delay
-
+<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/3db87edc-0bca-491d-8273-5ad612ace7cb" />
+<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/469d7626-9d31-49ef-b62b-06ca450f434e" />
 • Similarly, SDC can be read under the MMMC Object of “Constraints”.
 
 ### Fig.5 SDC Constraint file
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/d7080357-1cf3-4ec3-b40f-827d0f8d7934" />
+
 
 • Analysis Views are formed from combinations of SDC and Delay Corner.
 
 ### Fig.6 Add Analysis View Worstcase & Bestcase
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/e6091e95-daaa-4f45-b51d-e10e070733b0" />
+
 
 • Once “Best” and “Worst” Analysis views are created, assign them to Setup and Hold.
 
@@ -102,13 +109,17 @@ Adding Liberty Files (slow.lib, fast.lib) under “Library Sets
 
 • After saving the script, go back to Import Design window and Click “OK” to load your design.
 
-<img width="829" height="504" alt="image" src="https://github.com/user-attachments/assets/2ea41359-4fb2-4251-aaca-1dfe54f40769" />
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/342e9acd-9608-46e9-91b2-13b082075cee" />
+
 
 In the Import Design window click the save option to save the Default.globals file
 
 • A rectangular or square box appears in your GUI if and only if all the inputs are read properly.
 
 ### Fig.8 Core area
+
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/08f91daa-2050-4d95-937c-75e95749e187" />
+
 • The internal area of the box is called “Core Area”. 
 
 • The horizontal lines running along the width of Core are “Standard Cell Rows”. Every alternate of them are marked indicating alternate VDD and VSS rows. 
@@ -131,6 +142,8 @@ Steps under Floorplan :
 
 • The Yellow patch on the Left Bottom are the group of “Unassigned pins” which are to be 
 placed along the IO Boundary along with the Standard Cells [Gates].
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/3452b03c-2319-468e-bd70-4b399e18c722" />
+
 
 #### → Power Planning
 
@@ -175,6 +188,7 @@ Moreover, the cells that would be placed inside the core area are expected to ha
 • After the Special Route is complete, all the Standard Cell Rows turn to the Color coded for Metal 1 
 
 ### Fig. 10 Power plan 
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/09543b21-36f8-476b-9df3-260490a0744f" />
 
 The complete Power Planning process makes sure Every Standard Cell receives enough power to operate smoothly.
 
@@ -185,10 +199,14 @@ The complete Power Planning process makes sure Every Standard Cell receives enou
 2. Select Place → Place Standard Cell → Run Full Placement → Mode → Enable ‘Place I/O Pins’ → OK → OK .
    
 • All the Standard Cells and Pins are placed as per the communication between them, i.e., Two communicating Cells are placed as close as possible so that shorter Net lengths can be used for connections as Shorter Net Lengths enable Better Timing Results.
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/59cf75ee-4f4e-4287-a51b-cbe32cc812f2" />
+
 
 ### Fig. 11 Placement of standard Cells 
 
 • You can toggle the Layer Visibility from the list on the Right. The List of Layers available are shown on the right under “Layer” tab with colour coding.
+<img width="1917" height="1198" alt="image" src="https://github.com/user-attachments/assets/9117e168-dfeb-4df9-adff-36818a87312e" />
+
 
 ## Result
 Thus, the physical design stages up to placement for the Arithmetic Logi Unit were completed and verified.
